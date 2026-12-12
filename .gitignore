@@ -1,0 +1,18 @@
+# Roblox Studio lock and temp files
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxlx.lock
+
+# Rojo build output
+sourcemap.json
+*.rbxlx.bak
+
+# Editor and OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.secret
